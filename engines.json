@@ -2,11 +2,10 @@
  "format": 1,
  "base": {
   "files": [
-   "base.onnx_data_0",
-   "base.onnx_data_1",
-   "base.onnx_data_2",
-   "base.onnx_data_3",
-   "base.onnx_data_4"
+   "base.v2.onnx_data_0",
+   "base.v2.onnx_data_1",
+   "base.v2.onnx_data_2",
+   "base.v2.onnx_data_3"
   ],
   "config": "config.json",
   "tokenizer": [
@@ -14,7 +13,7 @@
    "tokenizer_config.json",
    "special_tokens_map.json"
   ],
-  "bytes": 456245970
+  "bytes": 367173632
  },
  "engines": [
   {
