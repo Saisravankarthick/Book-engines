@@ -7,13 +7,13 @@ Engines share one base and add a small per-author add-on. Book downloads the bas
 | Engine | Folder | Download |
 |---|---|---|
 | Shared base (needed once) | `base/` | 456 MB |
-| Mark Twain (works published in his lifetime) | `twain/` | 78 MB |
-| Rabindranath Tagore (his own English translations) | `tagore/` | 78 MB |
-| William Shakespeare | `shakespeare/` | 78 MB |
-| Oscar Wilde | `wilde/` | 78 MB |
-| Edgar Allan Poe | `poe/` | 137 MB |
-| Charles Dickens | `dickens/` | 78 MB |
+| Mark Twain (works published in his lifetime) | `twain/` | 25 MB |
+| Rabindranath Tagore (his own English translations) | `tagore/` | 25 MB |
+| William Shakespeare | `shakespeare/` | 25 MB |
+| Oscar Wilde | `wilde/` | 25 MB |
+| Edgar Allan Poe | `poe/` | 44 MB |
+| Charles Dickens | `dickens/` | 25 MB |
 
-The base is Pleias-pico-350m-Preview (Apache-2.0), stored at 8-bit with a 4-bit embedding table. Each add-on holds a low-rank summary of how training on that author changed the weights; together they keep about 76-90% of each engine's measured improvement on text it never saw. Files are under 100 MB each.
+The base is Pleias-pico-350m-Preview (Apache-2.0), stored at 8-bit with a 4-bit embedding table. Each add-on holds a low-rank summary of how training on that author changed the weights, stored at 4-bit in blocks of 32 (measured as good as 16-bit on held-out text); together they keep about 83-90% of each engine's measured improvement on text it never saw. Files are under 100 MB each.
 
 Terms: see [LICENSE](LICENSE) and [NOTICE](NOTICE). Source text: Project Gutenberg (public domain).

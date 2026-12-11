@@ -22,55 +22,54 @@
    "name": "Mark Twain",
    "graph": "twain/twain.onnx",
    "files": [
-    "twain.onnx_data_0"
+    "twain.q4.onnx_data_0"
    ],
-   "bytes": 78193914
+   "bytes": 24751104
   },
   {
    "id": "tagore",
    "name": "Rabindranath Tagore",
    "graph": "tagore/tagore.onnx",
    "files": [
-    "tagore.onnx_data_0"
+    "tagore.q4.onnx_data_0"
    ],
-   "bytes": 78194427
+   "bytes": 24751104
   },
   {
    "id": "shakespeare",
    "name": "William Shakespeare",
    "graph": "shakespeare/shakespeare.onnx",
    "files": [
-    "shakespeare.onnx_data_0"
+    "shakespeare.q4.onnx_data_0"
    ],
-   "bytes": 78196708
+   "bytes": 24751104
   },
   {
    "id": "wilde",
    "name": "Oscar Wilde",
    "graph": "wilde/wilde.onnx",
    "files": [
-    "wilde.onnx_data_0"
+    "wilde.q4.onnx_data_0"
    ],
-   "bytes": 78193914
+   "bytes": 24751104
   },
   {
    "id": "poe",
    "name": "Edgar Allan Poe",
    "graph": "poe/poe.onnx",
    "files": [
-    "poe.onnx_data_0",
-    "poe.onnx_data_1"
+    "poe.q4.onnx_data_0"
    ],
-   "bytes": 137831111
+   "bytes": 43880448
   },
   {
    "id": "dickens",
    "name": "Charles Dickens",
    "graph": "dickens/dickens.onnx",
    "files": [
-    "dickens.onnx_data_0"
+    "dickens.q4.onnx_data_0"
    ],
-   "bytes": 78194868
+   "bytes": 24751104
   }
  ]
 }
