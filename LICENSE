@@ -1,0 +1,18 @@
+Book writing engines: terms of use
+
+Copyright (c) 2026 Saisravankarthick. All rights reserved, except as stated below.
+
+1. These files are published so that the Book app (https://saisravankarthick.github.io/)
+   can download them into your browser. Using them through Book is permitted.
+
+2. Any other use, copying, redistribution or hosting of the trained engines
+   requires prior written permission from Saisravankarthick.
+
+3. The engines are built on Pleias-pico-350m-Preview by PleIAs, which is
+   licensed under the Apache License, Version 2.0 (LICENSE-APACHE-2.0). Nothing
+   here limits the rights the Apache License gives you in PleIAs's original
+   work. Its notices, and the NOTICE file, must stay with every copy.
+
+4. The engines are provided "as is", without warranty of any kind. They imitate
+   a writing style; what they write may be wrong, and it is not the author's
+   own work.
