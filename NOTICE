@@ -5,10 +5,11 @@ Each engine in this repository is a modified version of Pleias-pico-350m-Preview
 by PleIAs (https://huggingface.co/PleIAs), revision f175e52d0411f2c5273b5de549ddc98ce7f3f5d6,
 which is licensed under the Apache License, Version 2.0 (see LICENSE-APACHE-2.0).
 
-Changes made: every weight was further trained on public-domain works by one
-author (texts from Project Gutenberg, with the Project Gutenberg headers and
-licence removed), then converted to ONNX and stored at 8-bit precision with a
-4-bit embedding table, split into files under 100 MB.
+Changes made: the model was further trained on public-domain works by one
+author at a time (texts from Project Gutenberg, with the Project Gutenberg
+headers and licence removed). Each author's weight changes are stored as a
+low-rank add-on. The base is converted to ONNX and stored at 8-bit precision
+with a 4-bit embedding table. Files are split under 100 MB.
 
 Source text: Project Gutenberg. The works used are in the public domain.
 This project is not affiliated with or endorsed by PleIAs or Project Gutenberg.

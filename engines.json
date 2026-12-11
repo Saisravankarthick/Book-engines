@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "base": {
+  "files": [
+   "base.onnx_data_0",
+   "base.onnx_data_1",
+   "base.onnx_data_2",
+   "base.onnx_data_3",
+   "base.onnx_data_4"
+  ],
+  "config": "config.json",
+  "tokenizer": [
+   "tokenizer.json",
+   "tokenizer_config.json",
+   "special_tokens_map.json"
+  ],
+  "bytes": 456245970
+ },
+ "engines": [
+  {
+   "id": "twain",
+   "name": "Mark Twain",
+   "graph": "twain/twain.onnx",
+   "files": [
+    "twain.onnx_data_0"
+   ],
+   "bytes": 78193914
+  },
+  {
+   "id": "tagore",
+   "name": "Rabindranath Tagore",
+   "graph": "tagore/tagore.onnx",
+   "files": [
+    "tagore.onnx_data_0"
+   ],
+   "bytes": 78194427
+  },
+  {
+   "id": "shakespeare",
+   "name": "William Shakespeare",
+   "graph": "shakespeare/shakespeare.onnx",
+   "files": [
+    "shakespeare.onnx_data_0"
+   ],
+   "bytes": 78196708
+  },
+  {
+   "id": "wilde",
+   "name": "Oscar Wilde",
+   "graph": "wilde/wilde.onnx",
+   "files": [
+    "wilde.onnx_data_0"
+   ],
+   "bytes": 78193914
+  },
+  {
+   "id": "poe",
+   "name": "Edgar Allan Poe",
+   "graph": "poe/poe.onnx",
+   "files": [
+    "poe.onnx_data_0",
+    "poe.onnx_data_1"
+   ],
+   "bytes": 137831111
+  },
+  {
+   "id": "dickens",
+   "name": "Charles Dickens",
+   "graph": "dickens/dickens.onnx",
+   "files": [
+    "dickens.onnx_data_0"
+   ],
+   "bytes": 78194868
+  }
+ ]
+}
