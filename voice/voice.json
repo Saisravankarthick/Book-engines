@@ -1,0 +1,1 @@
+{ "format": 1, "version": "v1", "encoder": "voice/v1/encoder.onnx", "decoder": "voice/v1/decoder.onnx", "tokenizer": ["tokenizer.json", "tokenizer_config.json"], "bytes": 76894123 }

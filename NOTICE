@@ -30,3 +30,17 @@ at 8-bit (blocks of 128).
 Files are split under 100 MB.
 
 This project is not affiliated with or endorsed by Alibaba Cloud or the Qwen team.
+
+Tell, speech to text (folder voice/)
+-----------------------------------
+Tell uses Whisper base.en by OpenAI (https://github.com/openai/whisper;
+https://huggingface.co/openai/whisper-base.en, revision 911407f4214e0e1d82085af863093ec0b66f9cd6),
+released by OpenAI under the MIT License (see LICENSE-MIT-WHISPER); the Hugging Face
+model card lists Apache-2.0 (see LICENSE-APACHE-2.0).
+The files here are the 8-bit ONNX conversion published by Hugging Face's onnx-community
+(https://huggingface.co/onnx-community/whisper-base.en, revision
+51eefc0af78b103839eda9e7e4f4186acc6517fe): encoder_model_quantized.onnx (saved as
+encoder.onnx), decoder_model_merged_quantized.onnx (saved as decoder.onnx), tokenizer.json
+and tokenizer_config.json, unchanged.
+
+This project is not affiliated with or endorsed by OpenAI or Hugging Face.

@@ -22,4 +22,8 @@ The base is Pleias-pico-350m-Preview (Apache-2.0), stored at 8-bit in blocks of 
 
 It is Qwen3-0.6B (Apache-2.0) further trained on examples written for Book, merged, with its layers stored at 4-bit (blocks of 32) and its vocabulary table at 8-bit (blocks of 128). On Book's 99-request test the full-precision model passes 55; this browser build a little fewer, so Book always shows the plan first. Better versions will follow.
 
+## Tell (speech to text)
+
+`voice/` holds Tell's speech recogniser: Whisper base.en by OpenAI (MIT), as the 8-bit ONNX conversion by Hugging Face's onnx-community, unchanged (77 MB). It is downloaded once when Tell is first used and runs in the browser; what you say never leaves your device. `voice/voice.json` lists its files.
+
 Terms: see [LICENSE](LICENSE) and [NOTICE](NOTICE). Source text: Project Gutenberg (public domain).
