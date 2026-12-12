@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "version": "1",
+ "graph": "agent451/v1/agent451.onnx",
+ "files": [
+  "agent451.v1.onnx_data_0",
+  "agent451.v1.onnx_data_1",
+  "agent451.v1.onnx_data_2",
+  "agent451.v1.onnx_data_3",
+  "agent451.v1.onnx_data_4"
+ ],
+ "tokenizer": [
+  "tokenizer.json",
+  "tokenizer_config.json"
+ ],
+ "bytes": 463058730
+}

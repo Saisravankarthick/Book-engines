@@ -16,4 +16,10 @@ Engines share one base and add a small per-author add-on. Book downloads the bas
 
 The base is Pleias-pico-350m-Preview (Apache-2.0), stored at 8-bit in blocks of 128, with one vocabulary table serving both input and output. Each add-on holds a low-rank summary of how training on that author changed the weights, stored at 4-bit in blocks of 32 (measured as good as 16-bit on held-out text); together they keep about 83-90% of each engine's measured improvement on text it never saw. Files are under 100 MB each.
 
+## Agent 451
+
+`agent451/` holds Book's helper, 451: it reads what you ask in your own words and proposes changes in Book (new books, paper, covers, chapters, turning pages), which you approve before anything happens. It is optional, downloaded once (about 460 MB) when you turn it on, and runs in your browser; nothing you ask leaves your device. `agent451/agent451.json` lists its files; each version lives in its own folder (`v1/`).
+
+It is Qwen3-0.6B (Apache-2.0) further trained on examples written for Book, merged, with its layers stored at 4-bit (blocks of 32) and its vocabulary table at 8-bit (blocks of 128). On Book's 99-request test the full-precision model passes 55; this browser build a little fewer, so Book always shows the plan first. Better versions will follow.
+
 Terms: see [LICENSE](LICENSE) and [NOTICE](NOTICE). Source text: Project Gutenberg (public domain).
