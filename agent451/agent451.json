@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "1",
- "graph": "agent451/v1/agent451.onnx",
+ "version": "1.1",
+ "graph": "agent451/v1/agent451.lean.onnx",
  "files": [
   "agent451.v1.onnx_data_0",
   "agent451.v1.onnx_data_1",
