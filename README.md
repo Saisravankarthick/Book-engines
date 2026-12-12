@@ -22,6 +22,10 @@ The base is Pleias-pico-350m-Preview (Apache-2.0), stored at 8-bit in blocks of 
 
 It is Qwen3-0.6B (Apache-2.0) further trained on examples written for Book, merged, with its layers stored at 4-bit (blocks of 32) and its vocabulary table at 8-bit (blocks of 128). On Book's 99-request test the full-precision model passes 55; this browser build a little fewer, so Book always shows the plan first. Better versions will follow.
 
+### 451's command reader
+
+`agent451/reader/` holds the part of 451 that does things: a small model (23 MB) that reads a request in one pass, in a few milliseconds, and says which actions are meant, which settings were chosen and which words are names or numbers. Book then builds the plan, copies names from your own words, matches book titles to your real books, and asks whenever something is missing or unsure. It is all-MiniLM-L6-v2 (Apache-2.0) with three small output layers, further trained on requests written for Book, stored at 8-bit. On a test set written before its last training round it got 43 of 43 requests exactly right. `agent451/reader.json` lists where it is.
+
 ## Tell (speech to text)
 
 `voice/` holds Tell's speech recogniser: Whisper base.en by OpenAI (MIT), as the 8-bit ONNX conversion by Hugging Face's onnx-community, unchanged (77 MB). It is downloaded once when Tell is first used and runs in the browser; what you say never leaves your device. `voice/voice.json` lists its files.

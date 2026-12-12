@@ -44,3 +44,16 @@ encoder.onnx), decoder_model_merged_quantized.onnx (saved as decoder.onnx), toke
 and tokenizer_config.json, unchanged.
 
 This project is not affiliated with or endorsed by OpenAI or Hugging Face.
+
+451's command reader (folder agent451/reader/)
+-----------------------------------------------
+The command reader is a modified version of all-MiniLM-L6-v2 by the Sentence-Transformers
+project (https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),
+revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41, which is licensed under the
+Apache License, Version 2.0 (see LICENSE-APACHE-2.0).
+
+Changes made: three small output layers were added (which actions are meant, which
+settings were chosen, which words are names or numbers) and the whole model was further
+trained on requests written for Book by its own scripts and by hand; they contain no
+third-party text. The model is converted to ONNX and stored at 8-bit precision
+(per channel).
