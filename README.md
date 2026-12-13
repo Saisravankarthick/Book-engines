@@ -24,7 +24,7 @@ It is Qwen3-0.6B (Apache-2.0) further trained on examples written for Book, merg
 
 ### 451's command reader
 
-`agent451/reader/` holds the part of 451 that does things: a small model (23 MB) that reads a request in one pass, in a few milliseconds, and says which actions are meant, which settings were chosen and which words are names or numbers. Book then builds the plan, copies names from your own words, matches book titles to your real books, and asks whenever something is missing or unsure. It is all-MiniLM-L6-v2 (Apache-2.0) with three small output layers, further trained on requests written for Book, stored at 8-bit. On a test set written before its last training round it got 43 of 43 requests exactly right. `agent451/reader.json` lists where it is.
+`agent451/reader/` holds the part of 451 that does things: a small model (23 MB) that reads a request in one pass, in a few milliseconds, and says which actions are meant, which settings were chosen and which words are names or numbers. Book then builds the plan, copies names from your own words, matches book titles to your real books, and asks whenever something is missing or unsure. It is all-MiniLM-L6-v2 (Apache-2.0) with three small output layers, further trained on requests written for Book, stored at 8-bit. Version 2 (`agent451/reader/v2/`) adds two-colour covers ("navy cover with gold writing") and on/off said either way ("no more serial numbers"); on a test set written before its last training round it got 30 of 30 requests exactly right, and version 1's test set 42 of 43. Each version has its own folder and is never changed after it is published. `agent451/reader.json` lists which one Book uses.
 
 ## Tell (speech to text)
 
